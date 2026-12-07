@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Souza",
+    "mini": "Engenheira front-end",
+    "foto": "img/palestrante.svg"
+  },
+  {
+    "id": 2,
+    "nome": "Bruno Lima",
+    "mini": "Analista de dados",
+    "foto": "img/palestrante.svg"
+  }
+]

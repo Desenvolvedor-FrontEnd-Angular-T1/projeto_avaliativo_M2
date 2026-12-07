@@ -1,0 +1,33 @@
+// EXEMPLO de partial: variáveis viram custom properties e um mixin é reutilizado.
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+:root {
+  @each $nome, $valor in v.$cores {
+    --#{$nome}: #{$valor};
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, 'Segoe UI', Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.conteiner {
+  @include m.conteiner;
+}
+
+// TODO (RF20): grade de eventos com 1, 2 e 3 colunas usando m.a-partir-de().
+// TODO (RF10): estilos de destaque das vagas (lembre: nunca informar só pela cor).

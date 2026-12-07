@@ -1,0 +1,24 @@
+<h1>Mural de avisos (exemplo)</h1>
+<p>Favoritos: {{ total() }}</p>
+
+<label for="busca">Buscar aviso</label>
+<input id="busca" type="search" [formControl]="busca" />
+
+@if (tela(); as estado) {
+  @if (estado.carregando) {
+    <p role="status">Carregando…</p>
+  } @else if (estado.erro) {
+    <p role="alert">{{ estado.erro }} A API está no ar? (npm run api)</p>
+    <!-- DESAFIO (RF07): acrescente um botão "Tentar de novo" na sua tela de eventos. -->
+  } @else {
+    @for (aviso of estado.avisos; track aviso.id) {
+      <app-card-aviso
+        [aviso]="aviso"
+        [favorito]="favoritos().includes(aviso.id)"
+        (alternar)="alternarFavorito($event)"
+      />
+    } @empty {
+      <p>Nenhum aviso encontrado.</p>
+    }
+  }
+}
