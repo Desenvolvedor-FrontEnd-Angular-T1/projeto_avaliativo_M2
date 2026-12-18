@@ -1,0 +1,83 @@
+{
+  "eventos": [
+    {
+      "id": 1,
+      "titulo": "Angular na prática: do zero ao deploy",
+      "descricao": "Angular na prática: do zero ao deploy. Texto de exemplo: troque pela sua descrição.",
+      "categoria": "Front-End",
+      "modalidade": "presencial",
+      "data": "2027-02-20T19:00:00",
+      "local": "Florianópolis - SC",
+      "link": null,
+      "preco": 0,
+      "vagas": 40,
+      "inscritos": 36,
+      "imagem": "img/front-end.svg",
+      "palestranteId": 1
+    },
+    {
+      "id": 2,
+      "titulo": "Dashboards para iniciantes",
+      "descricao": "Dashboards para iniciantes. Texto de exemplo: troque pela sua descrição.",
+      "categoria": "Dados",
+      "modalidade": "online",
+      "data": "2027-02-25T20:00:00",
+      "local": null,
+      "link": "https://example.com/ao-vivo",
+      "preco": 49.9,
+      "vagas": 100,
+      "inscritos": 68,
+      "imagem": "img/dados.svg",
+      "palestranteId": 2
+    },
+    {
+      "id": 3,
+      "titulo": "Como montar um portfólio",
+      "descricao": "Como montar um portfólio. Texto de exemplo: troque pela sua descrição.",
+      "categoria": "Carreira",
+      "modalidade": "presencial",
+      "data": "2027-03-02T18:30:00",
+      "local": "Florianópolis - SC",
+      "link": null,
+      "preco": 0,
+      "vagas": 30,
+      "inscritos": 30,
+      "imagem": "img/carreira.svg",
+      "palestranteId": 1
+    }
+  ],
+  "palestrantes": [
+    {
+      "id": 1,
+      "nome": "Ana Souza",
+      "mini": "Engenheira front-end",
+      "foto": "img/palestrante.svg"
+    },
+    {
+      "id": 2,
+      "nome": "Bruno Lima",
+      "mini": "Analista de dados",
+      "foto": "img/palestrante.svg"
+    }
+  ],
+  "avisos": [
+    {
+      "id": 1,
+      "titulo": "Inscrições abertas para voluntários",
+      "area": "comunidade",
+      "publicadoEm": "2026-10-10"
+    },
+    {
+      "id": 2,
+      "titulo": "Novo laboratório disponível",
+      "area": "infraestrutura",
+      "publicadoEm": "2026-11-18"
+    },
+    {
+      "id": 3,
+      "titulo": "Chamada de palestras",
+      "area": "comunidade",
+      "publicadoEm": "2026-12-01"
+    }
+  ]
+}
